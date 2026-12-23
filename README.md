@@ -1,40 +1,57 @@
-# AIFFEL_quest_rs
-cd ~/Desktop
-git clone https://github.com/kangminseok666-code/AIFFEL_quest_rs.git
-cd AIFFEL_quest_rs
-for name in 01_주제1 02_주제2 03_주제3 04_주제4 05_주제5; do
-  mkdir -p MainQuest/MainQuest_$name
-  cp ~/Downloads/README.md MainQuest/MainQuest_$name/
-done
+## AIFFEL Campus Quest
 
-for name in 01_주제1 02_주제2; do
-  mkdir -p Exploration/Exploration_$name
-  cp ~/Downloads/README.md Exploration/Exploration_$name/
-done
+This repository keeps records of my Quest work during AIFFEL (AI Researcher course, cohort 20).
 
-for name in 01_주제1 02_주제2; do
-  mkdir -p DeepDive/DeepDive_$name
-  cp ~/Downloads/README.md DeepDive/DeepDive_$name/
-done
-# AIFFEL_quest_rs
-아이펠 AI 리서처 과정의 퀘스트를 모아 둔 레포지토리입니다.
 
-## 레포지토리 구조
-```bash
-AIFFEL_quest_rs
-├── MainQuest
-│   ├── MainQuest_01_주제1
-│   │   └── README.md
-│   └── MainQuest_02_주제2
-│       └── README.md
-├── Exploration
-│   └── Exploration_01_주제1
-│       └── README.md
-└── DeepDive
-    └── DeepDive_01_주제1
-        └── README.md
 ```
-git status
-git add .
-git commit -m "레포지토리 구조 구성"
-git push
+
+AIFFEL_quest_rs
+├── DeepDive
+│   ├── DeepDive_01_CAM
+│   │   └── README.md
+│   ├── DeepDive_03_Object
+│   │   └── README.md
+│   ├── DeepDive_05_Segmentation
+│   │   └── README.md
+│   ├── DeepDive_07_PoseEstimation
+│   │   └── README.md
+│   ├── DeepDive_09_Attention
+│   │   └── README.md
+│   ├── DeepDive_11_Transformer
+│   │   └── README.md
+│   ├── DeepDive_13_BERT
+│   │   └── README.md
+│   ├── DeepDive_15_KoChatgpt
+│   │   └── README.md
+│   └── DeepDive_17_GenAI
+│       └── README.md
+├── Exploration
+│   ├── Exploration_01_photo
+│   │   └── README.md
+│   ├── Exploration_02_ResNet
+│   │   └── README.md
+│   ├── Exploration_03_Augmentation
+│   │   └── README.md
+│   ├── Exploration_04_WordEmbedding
+│   │   └── README.md
+│   ├── Exploration_05_Sentiment
+│   │   └── README.md
+│   ├── Exploration_06_Tokeniser
+│   │   └── README.md
+│   ├── Exploration_07_Summary
+│   │   └── README.md
+│   └── Exploration_08_topic
+│       └── README.md
+├── MainQuest
+│   ├── MainQuest_01_Exploration
+│   │   └── README.md
+│   ├── MainQuest_02_DLthon
+│   │   └── README.md
+│   ├── MainQuest_03_DeepDive
+│   │   └── README.md
+│   ├── MainQuest_04_Pre365
+│   │   └── README.md
+│   └── MainQuest_05_365challenge
+│       └── README.md
+└── README.md
+```
